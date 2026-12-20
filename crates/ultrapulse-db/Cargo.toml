@@ -1,0 +1,13 @@
+[package]
+name = "ultrapulse-db"
+version.workspace = true
+edition.workspace = true
+
+[dependencies]
+ultrapulse-core.workspace = true
+thiserror.workspace = true
+tokio.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+sqlx.workspace = true
+redis.workspace = true

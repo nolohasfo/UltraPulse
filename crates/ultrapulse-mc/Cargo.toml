@@ -1,0 +1,18 @@
+[package]
+name = "ultrapulse-mc"
+version.workspace = true
+edition.workspace = true
+
+[dependencies]
+ultrapulse-core.workspace = true
+ultrapulse-tunnel.workspace = true
+thiserror.workspace = true
+tokio.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+chrono.workspace = true
+sysinfo.workspace = true
+zip.workspace = true
+
+[dev-dependencies]
+tempfile = "3.15"

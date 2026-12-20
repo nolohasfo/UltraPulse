@@ -1,0 +1,25 @@
+[package]
+name = "ultrapulse-ui"
+version.workspace = true
+edition.workspace = true
+
+[[bin]]
+name = "ultrapulse"
+path = "src/main.rs"
+
+[dependencies]
+ultrapulse-core.workspace = true
+ultrapulse-api.workspace = true
+ultrapulse-ssh.workspace = true
+ultrapulse-db.workspace = true
+ultrapulse-tunnel.workspace = true
+ultrapulse-mc.workspace = true
+anyhow.workspace = true
+tokio.workspace = true
+parking_lot.workspace = true
+zeroize.workspace = true
+eframe.workspace = true
+egui.workspace = true
+egui_extras.workspace = true
+egui_plot.workspace = true
+rfd = "0.15"
